@@ -15,7 +15,7 @@ for count in reproduced_count:
         elif pass_threshold <= cpu < fail_threshold:
             print(f"{ticket_id} - CPU {cpu}% - Result: WARNING")
         elif cpu >= fail_threshold and repro_rate < reproducible_threshold:
-            print(f"{ticket_id} - CPU {cpu}% - Result: FAIL -  Intermittent")
+            print(f"{ticket_id} - CPU {cpu}% - Result: FAIL - Intermittent")
         else:
             print(f"{ticket_id} - CPU {cpu}% - Result: FAIL - Reproducible")
 
