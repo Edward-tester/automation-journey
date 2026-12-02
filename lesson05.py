@@ -25,3 +25,10 @@ print("firmware" in environment)  # Output: True
 
 for key, value in environment.items():
     print(f" {key}: {value} ")
+
+    # if field not in ticket:
+    #     print(f"FiTS-768 - IMCOMPLETE - MISSING - {field}")
+    # elif ticket[field] == "":
+    #     print(f"FiTS-768 - IMCOMPLETE - EMPTY - {field}")
+    # else:
+    #     print(f"FITS-768 - COMPLETE")
