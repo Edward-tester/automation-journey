@@ -17,8 +17,8 @@ if __name__ == "__main__":
         "firmware": "", "repro_rate": "random"},
         {"id": "FITS-819", "app_version": "1.8.0.10", "os": "Windows 10", "device": "ClubSport DD",
           "firmware": "1.6.0.3", "repro_rate": "7/7"},
-]
-    for ticket in tickets:
+        ]
+    for ticket in tickets: 
         missing = find_missing_fields(ticket, required_fields)
         if missing:
             print(f"{ticket['id']} - INCOMPLETE - Missing: {missing}")
